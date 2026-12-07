@@ -120,9 +120,12 @@ def main() -> None:
     st.subheader("Phased Delivery Roadmap")
     st.markdown(
         """
-        - **Phase 1 (Active):** Project structure, Docker Compose, PostgreSQL + pgvector, Redis, FastAPI, Streamlit, n8n foundation
-        - **Phase 2:** Multi-source job ingestion (Remotive, Arbeitnow, RemoteOK, optional Adzuna) & PostgreSQL persistence
-        - **Phase 3:** Resume parsing (PDF/DOCX), local Sentence Transformers embeddings, pgvector RAG
+        - **Phase 1 (Active):** Project structure, Docker Compose, PostgreSQL + pgvector,
+          Redis, FastAPI, Streamlit, and n8n foundation
+        - **Phase 2:** Multi-source job ingestion (Remotive, Arbeitnow, RemoteOK,
+          optional Adzuna) and PostgreSQL persistence
+        - **Phase 3:** Resume parsing (PDF/DOCX), local Sentence Transformers embeddings,
+          and pgvector RAG
         - **Phase 4:** Deterministic job scoring & 5 specialized AI agents
         - **Phase 5:** n8n orchestration workflows, email digests, human-in-the-loop approvals
         - **Phase 6:** Full Application Tracker & Plotly analytics dashboard

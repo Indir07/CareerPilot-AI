@@ -1,7 +1,7 @@
 """Health verification service for PostgreSQL, pgvector, and Redis."""
 
-from datetime import UTC, datetime
 import time
+from datetime import UTC, datetime
 
 import redis
 from sqlalchemy import text

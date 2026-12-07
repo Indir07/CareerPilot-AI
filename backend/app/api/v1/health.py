@@ -33,7 +33,9 @@ def liveness_check(
     summary="Readiness check",
     responses={
         status.HTTP_200_OK: {"description": "All core dependencies are healthy"},
-        status.HTTP_503_SERVICE_UNAVAILABLE: {"description": "One or more dependencies are degraded"},
+        status.HTTP_503_SERVICE_UNAVAILABLE: {
+            "description": "One or more dependencies are degraded"
+        },
     },
 )
 def readiness_check(
