@@ -1,0 +1,85 @@
+# Default configurable professional profile and scoring configuration.
+# Users can customize this file or update profile settings via the application
+# in later phases. Business logic must never hardcode these values.
+
+profile:
+  full_name: "Candidate Profile (Configurable)"
+  location: "Pakistan"
+  timezone: "Asia/Karachi (UTC+5)"
+  education:
+    - degree: "BS Computer Science"
+      status: "completed"
+  experience_summary:
+    - "Data Engineering internship experience"
+    - "Data Science internship experience"
+    - "Freelance Data Engineering projects"
+
+interests:
+  - "Data Engineering"
+  - "Data Science"
+  - "Artificial Intelligence / Machine Learning"
+  - "Big Data Engineering"
+  - "Cloud Data Engineering"
+  - "Analytics Engineering"
+
+skills:
+  core:
+    - "Python"
+    - "SQL"
+    - "ETL / ELT"
+    - "Data Warehousing"
+  big_data_and_orchestration:
+    - "PySpark"
+    - "Apache Spark"
+    - "Apache Airflow"
+    - "Delta Lake"
+  cloud_and_data_platforms:
+    - "Azure Data Factory"
+    - "Azure Databricks"
+    - "Azure Synapse Analytics"
+    - "BigQuery"
+  databases:
+    - "PostgreSQL"
+    - "MongoDB"
+  infrastructure_and_backend:
+    - "Docker"
+    - "Terraform"
+    - "FastAPI"
+  bi_and_analytics:
+    - "Power BI"
+
+preferences:
+  remote_only: true
+  eligible_countries:
+    - "Pakistan"
+    - "Worldwide"
+    - "Anywhere"
+    - "Remote"
+  seniority_levels:
+    - "Junior"
+    - "Entry-level"
+    - "Intermediate"
+  preferred_shifts:
+    - "Day"
+    - "Morning"
+    - "Flexible"
+  languages:
+    - "English"
+  exclusions:
+    seniority_excluded:
+      - "Principal"
+      - "Staff"
+      - "Director"
+      - "VP"
+    work_authorization_excluded:
+      - "US Citizen only"
+      - "Security Clearance required"
+      - "EU work permit required"
+
+scoring_weights:
+  technical_skill_alignment: 0.30
+  experience_alignment: 0.20
+  remote_and_location_eligibility: 0.15
+  education_requirements: 0.10
+  salary_and_shift_compatibility: 0.15
+  career_growth_relevance: 0.10

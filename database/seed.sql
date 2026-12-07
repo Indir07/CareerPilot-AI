@@ -1,0 +1,3 @@
+-- CareerPilot AI - Synthetic Development Seed Data
+-- Note: Synthetic seed records for local development will be populated once
+-- core domain tables (profiles, jobs, skills) are created in Phase 2.

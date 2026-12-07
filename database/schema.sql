@@ -1,0 +1,4 @@
+-- CareerPilot AI - Application Database Schema Reference
+-- Note: Phase 1 initializes PostgreSQL extensions and databases in database/init/01_init.sql.
+-- Full relational and pgvector tables will be introduced via SQLAlchemy models and Alembic
+-- migrations starting in Phase 2 and Phase 3.
